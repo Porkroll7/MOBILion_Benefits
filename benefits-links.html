@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MOBILion Systems - Employee Benefits Portal</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #1a3d37 0%, #109a77 100%);
+        height: 100vh;
+        overflow: hidden;
+        color: #ffffff;
+      }
+
+      .container {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        padding: 30px;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      header {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .logo {
+        width: 300px;
+        height: auto;
+        margin-bottom: 15px;
+        border-radius: 12px;
+        background: white;
+        padding: 7px;
+      }
+
+      h1 {
+        font-size: 2em;
+        font-weight: 300;
+        margin-bottom: 5px;
+        color: #ffffff;
+      }
+
+      .subtitle {
+        font-size: 1.2em;
+        color: rgba(255, 255, 255, 0.8);
+        font-weight: 300;
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 15px;
+        flex: 1;
+        align-content: start;
+      }
+
+      .category-btn {
+        background: rgba(255, 255, 255, 0.95);
+        border: 2px solid transparent;
+        border-radius: 12px;
+        padding: 20px 15px;
+        text-decoration: none;
+        color: #1a3d37;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        position: relative;
+        overflow: hidden;
+        min-height: 120px;
+      }
+
+      .category-btn:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        border-color: #109a77;
+        background: #ffffff;
+      }
+
+      .category-btn::before {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 4px;
+        background: linear-gradient(90deg, #109a77, #1a3d37);
+        transform: scaleX(0);
+        transition: transform 0.3s ease;
+      }
+
+      .category-btn:hover::before {
+        transform: scaleX(1);
+      }
+
+      .btn-icon {
+        font-size: 2em;
+        margin-bottom: 8px;
+        display: block;
+      }
+
+      .btn-title {
+        font-size: 0.95em;
+        font-weight: 600;
+        color: #1a3d37;
+        margin-bottom: 3px;
+      }
+
+      .btn-subtitle {
+        font-size: 0.75em;
+        color: #666;
+        font-weight: 400;
+      }
+
+      footer {
+        text-align: center;
+        padding-top: 20px;
+        font-size: 0.8em;
+        color: rgba(255, 255, 255, 0.7);
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        margin-top: auto;
+      }
+
+      footer p {
+        margin: 3px 0;
+      }
+
+      .hr-contact {
+        color: rgba(255, 255, 255, 0.9);
+        font-weight: 500;
+      }
+
+      @media (max-width: 1200px) {
+        .grid-container {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+
+      @media (max-width: 900px) {
+        .grid-container {
+          grid-template-columns: repeat(3, 1fr);
+        }
+
+        .category-btn {
+          min-height: 100px;
+          padding: 15px 10px;
+        }
+      }
+
+      @media (max-width: 600px) {
+        .grid-container {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 10px;
+        }
+
+        h1 {
+          font-size: 1.5em;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <img src="MOBILion_logo.png" alt="MOBILion Systems Logo" class="logo" />
+        <h1>Employee Benefits Portal</h1>
+        <p class="subtitle">Quick Access to All Your 2025 Benefits Resources</p>
+      </header>
+
+      <div class="grid-container">
+        <!-- Medical & RX -->
+        <a href="https://www.ibx.com" class="category-btn" target="_blank">
+          <span class="btn-icon">🏥</span>
+          <div class="btn-title">Medical & RX</div>
+          <div class="btn-subtitle">Independence Blue Cross</div>
+        </a>
+
+        <!-- Teladoc -->
+        <a
+          href="https://www.teladochealth.com"
+          class="category-btn"
+          target="_blank"
+        >
+          <span class="btn-icon">💻</span>
+          <div class="btn-title">Teladoc Health</div>
+          <div class="btn-subtitle">24/7 Virtual Care</div>
+        </a>
+
+        <!-- Dental -->
+        <a
+          href="https://www.unitedconcordia.com"
+          class="category-btn"
+          target="_blank"
+        >
+          <span class="btn-icon">🦷</span>
+          <div class="btn-title">Dental</div>
+          <div class="btn-subtitle">United Concordia</div>
+        </a>
+
+        <!-- Vision -->
+        <a href="https://www.ibx.com" class="category-btn" target="_blank">
+          <span class="btn-icon">👓</span>
+          <div class="btn-title">Vision</div>
+          <div class="btn-subtitle">Davis Vision via IBC</div>
+        </a>
+
+        <!-- HSA/FSA -->
+        <a
+          href="https://www.claritybenefitsolutions.com"
+          class="category-btn"
+          target="_blank"
+        >
+          <span class="btn-icon">💰</span>
+          <div class="btn-title">HSA & FSA</div>
+          <div class="btn-subtitle">Clarity Benefits</div>
+        </a>
+
+        <!-- 401k -->
+        <a
+          href="https://myretirementbenefit.voya.com/17c8"
+          class="category-btn"
+          target="_blank"
+        >
+          <span class="btn-icon">📈</span>
+          <div class="btn-title">401(k) Plan</div>
+          <div class="btn-subtitle">Voya Retirement</div>
+        </a>
+
+        <!-- EAP -->
+        <a
+          href="https://portal.bhsonline.com"
+          class="category-btn"
+          target="_blank"
+        >
+          <span class="btn-icon">🤝</span>
+          <div class="btn-title">Employee Assistance</div>
+          <div class="btn-subtitle">BHS Portal</div>
+        </a>
+
+        <!-- Life Insurance -->
+        <a
+          href="https://www.willprep.uprisehealth.com"
+          class="category-btn"
+          target="_blank"
+        >
+          <span class="btn-icon">🛡️</span>
+          <div class="btn-title">Life Insurance</div>
+          <div class="btn-subtitle">Guardian Benefits</div>
+        </a>
+
+        <!-- Pet Insurance -->
+        <a
+          href="https://www.aspcapetinsurance.com/MOBILion"
+          class="category-btn"
+          target="_blank"
+        >
+          <span class="btn-icon">🐾</span>
+          <div class="btn-title">Pet Insurance</div>
+          <div class="btn-subtitle">ASPCA 10% Discount</div>
+        </a>
+
+        <!-- Blue365 Deals -->
+        <a
+          href="https://www.blue365deals.com"
+          class="category-btn"
+          target="_blank"
+        >
+          <span class="btn-icon">🎁</span>
+          <div class="btn-title">Wellness Deals</div>
+          <div class="btn-subtitle">Blue365 Discounts</div>
+        </a>
+
+        <!-- Student Loans -->
+        <a
+          href="https://goto.gradfin.com/independence"
+          class="category-btn"
+          target="_blank"
+        >
+          <span class="btn-icon">🎓</span>
+          <div class="btn-title">Student Loans</div>
+          <div class="btn-subtitle">GradFin Services</div>
+        </a>
+
+        <!-- Medicare -->
+        <a href="https://www.medicare.gov" class="category-btn" target="_blank">
+          <span class="btn-icon">🏛️</span>
+          <div class="btn-title">Medicare</div>
+          <div class="btn-subtitle">Government Program</div>
+        </a>
+
+        <!-- Healthcare.gov -->
+        <a
+          href="https://www.healthcare.gov"
+          class="category-btn"
+          target="_blank"
+        >
+          <span class="btn-icon">🇺🇸</span>
+          <div class="btn-title">Marketplace</div>
+          <div class="btn-subtitle">Healthcare.gov</div>
+        </a>
+
+        <!-- Voya Learn -->
+        <a
+          href="https://www.voya.com/voyalearn"
+          class="category-btn"
+          target="_blank"
+        >
+          <span class="btn-icon">📚</span>
+          <div class="btn-title">Financial Education</div>
+          <div class="btn-subtitle">Voya Learn</div>
+        </a>
+
+        <!-- Find Dentist -->
+        <a
+          href="https://www.unitedconcordia.com/FindADentist"
+          class="category-btn"
+          target="_blank"
+        >
+          <span class="btn-icon">🔍</span>
+          <div class="btn-title">Find a Dentist</div>
+          <div class="btn-subtitle">Provider Search</div>
+        </a>
+      </div>
+
+      <footer>
+        <p>
+          <strong>MOBILion Systems, Inc.</strong> | 4 Hillman Dr Ste 130, Chadds
+          Ford, PA 19317
+        </p>
+        <p class="hr-contact">HR Contact: Katie Spruance | 📞 610-291-2649</p>
+      </footer>
+    </div>
+  </body>
+</html>
